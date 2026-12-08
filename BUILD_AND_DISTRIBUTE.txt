@@ -1,0 +1,14 @@
+DAG 0.8.7 Beta 1 — Windows x64 build
+Install Visual Studio 2022 with Desktop development with C++, CMake 3.22+
+and Git. Run build.bat from the repository root. Internet access is needed
+for FetchContent to retrieve JUCE 8.0.6. The build copies the modified VST3
+wrapper and DAGNativeBridge.h into the fetched JUCE tree.
+Output: build/DAG_artefacts/Release/VST3/
+Run dumpbin /dependents on the binary inside Contents/x86_64-win to check
+runtime dependencies. Test on a clean Windows x64 PC.
+For a release, ZIP the complete VST3 bundle, README.txt, README_IT.txt,
+LICENSE and THIRD_PARTY_NOTICES.md, plus applicable dependency notices.
+Provide the corresponding source at the matching public Git tag, including
+build scripts and dependency source as required by the AGPL. Preserve all
+upstream notices. Do not distribute binaries until licensing and dependency
+notices have been checked. macOS and Linux builds are not validated.

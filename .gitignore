@@ -1,0 +1,11 @@
+/build/
+/out/
+/.vs/
+CMakeUserPresets.json
+*.user
+*.suo
+*.pdb
+*.obj
+*.vst3/
+*.zip
+.DS_Store
